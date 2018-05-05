@@ -24,7 +24,7 @@ Vec3 has the following data:
 0    4        12
 |   x|       y|z|
 ```
-More information about [Data Structure Alignment](https://en.wikipedia.org/wiki/Data_structure_alignment)
+More information about <a href="https://en.wikipedia.org/wiki/Data_structure_alignment" target="_blank">Data Structure Alignment</a>
 In total 13 bytes are required for storage. 
 
 
